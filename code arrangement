@@ -1,0 +1,22 @@
+CodeVault/
+│
+├── C/
+│   ├── HelloWorld.c
+│   ├── Factorial.c
+│   ├── Palindrome.c
+│   └── EvenOdd.c
+│
+├── Java/
+│   ├── Calculator.java
+│   ├── ReverseNumber.java
+│   ├── Palindrome.java
+│   └── StudentManagement.java
+│
+├── DSA/
+│   ├── Arrays/
+│   ├── LinkedList/
+│   ├── Stack/
+│   ├── Queue/
+│   └── SearchingSorting/
+│
+└── README.md
